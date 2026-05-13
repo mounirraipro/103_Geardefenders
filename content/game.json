@@ -1,0 +1,280 @@
+{
+  "name": "Gear Defenders",
+  "domain": "geardefenders.org",
+  "slug": "geardefenders",
+  "genre": "Strategy Defense",
+  "iframeUrl": "/game/index.html",
+  "embedUrl": "https://html5.gamemonetize.co/g1okbcx683hwfsrcnul1adpb8xf2umgw/",
+  "embedSource": "GameMonetize - Tower Defenders",
+  "seo": {
+    "title": "Gear Defenders Online - Free Strategy Defense Game",
+    "description": "Play Gear Defenders online for free. Build defenses, upgrade between waves, and hold your ground in a browser strategy game with no download.",
+    "keywords": [
+      "Gear Defenders",
+      "Gear Defenders online",
+      "tower defense game",
+      "free strategy game",
+      "browser defense game"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Play Gear Defenders online",
+    "heroSubtitle": "A wave-defense strategy game where smart upgrades matter more than fast clicks.",
+    "lede": "Gear Defenders is a free browser defense game about holding the line, improving your setup, and making good upgrade choices between enemy waves.",
+    "stats": [
+      {
+        "value": "Free",
+        "label": "Browser Play"
+      },
+      {
+        "value": "0",
+        "label": "Downloads"
+      },
+      {
+        "value": "Fast",
+        "label": "Session Start"
+      },
+      {
+        "value": "Mobile",
+        "label": "Friendly"
+      }
+    ],
+    "about": {
+      "kicker": "About Gear Defenders",
+      "headline": "What makes Gear Defenders worth playing?",
+      "paragraph1": "Each round asks you to protect your position while enemies push forward. Your rewards can be turned into stronger defenses, giving every decision a clear impact on the next wave.",
+      "paragraph2": "Because the game runs in the browser, you can play a full defense session without installing anything. It is a good fit for players who enjoy planning, upgrades, and steady tactical pressure."
+    },
+    "howToPlay": {
+      "headline": "How to play Gear Defenders",
+      "subheading": "Learn the basics, then improve through practice."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Load the play page and wait for the browser game to appear inside the game window."
+      },
+      {
+        "icon": "eye",
+        "title": "Read the First Screen",
+        "desc": "Check the objective and controls before you make your first move."
+      },
+      {
+        "icon": "target",
+        "title": "Play With Intent",
+        "desc": "Focus on one clear goal at a time so each attempt teaches you something useful."
+      },
+      {
+        "icon": "refresh",
+        "title": "Adjust Your Strategy",
+        "desc": "Use each restart or new round to improve timing, upgrades, or positioning."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Keep Progressing",
+        "desc": "Build confidence as the challenge grows and aim for a cleaner run."
+      }
+    ],
+    "categories": [
+      {
+        "name": "Beginner",
+        "icon": "star",
+        "color": "#10b981",
+        "bg": "#d1fae5",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Timing",
+        "icon": "target",
+        "color": "#3b82f6",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Strategy",
+        "icon": "zap",
+        "color": "#f59e0b",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Challenge",
+        "icon": "trophy",
+        "color": "#8b5cf6",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Replay",
+        "icon": "refresh",
+        "color": "#ef4444",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant Play",
+        "desc": "Start in the browser without installing software or creating an account."
+      },
+      {
+        "icon": "target",
+        "title": "Clear Objectives",
+        "desc": "Each round gives you a simple goal that is easy to understand and satisfying to improve."
+      },
+      {
+        "icon": "device",
+        "title": "Desktop and Mobile",
+        "desc": "The game wrapper is built to fill the screen on modern phones, tablets, and computers."
+      },
+      {
+        "icon": "refresh",
+        "title": "Replay Friendly",
+        "desc": "Short sessions make it easy to retry, improve, and come back later."
+      },
+      {
+        "icon": "shield",
+        "title": "Family Friendly Page",
+        "desc": "The site avoids chat, user uploads, and account systems on its own pages."
+      },
+      {
+        "icon": "book",
+        "title": "Helpful Guides",
+        "desc": "FAQ and how-to sections explain the game clearly without overpromising results."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Gear Defenders free to play?",
+        "a": "Yes. Gear Defenders can be played free in your browser through the local game page."
+      },
+      {
+        "q": "Do I need to download Gear Defenders?",
+        "a": "No download is required. Open the play page and the game loads in an embedded browser frame."
+      },
+      {
+        "q": "Does Gear Defenders work on mobile?",
+        "a": "The page is mobile friendly, though the best controls can depend on the embedded game and your device."
+      },
+      {
+        "q": "Is an account required?",
+        "a": "No account is required on this site. You can start playing without registration."
+      },
+      {
+        "q": "What should I do if the game does not load?",
+        "a": "Refresh the page, check your connection, and make sure your browser allows embedded game content."
+      },
+      {
+        "q": "Is the site suitable for casual play?",
+        "a": "Yes. The content is written for simple, casual browser play and short sessions."
+      }
+    ],
+    "cta": {
+      "headline": "Start Gear Defenders now",
+      "subtext": "Open the play page and enjoy a quick browser session with no setup."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three simple steps to start playing",
+    "steps": [
+      {
+        "title": "Open Gear Defenders",
+        "desc": "Use the play page to load the local game wrapper."
+      },
+      {
+        "title": "Learn the Controls",
+        "desc": "Read the in-game prompts and try a short first round."
+      },
+      {
+        "title": "Improve Each Run",
+        "desc": "Use what you learn to make cleaner moves and smarter choices."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "What is Gear Defenders?",
+        "a": "Gear Defenders is a free browser defense game about holding the line, improving your setup, and making good upgrade choices between enemy waves."
+      },
+      {
+        "q": "Can I play without installing anything?",
+        "a": "Yes. The game is embedded in a local browser page and does not require an app install."
+      },
+      {
+        "q": "Can I play at school or work?",
+        "a": "That depends on your network rules. Always follow the policies for the device and connection you are using."
+      },
+      {
+        "q": "Why is the game inside a frame?",
+        "a": "The local wrapper keeps the site URL consistent while loading the playable game from its external source."
+      },
+      {
+        "q": "Does this site collect game accounts?",
+        "a": "No. This site does not provide account registration or social features."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Gear Defenders is easiest to enjoy when you start slowly, learn the controls, and improve one decision at a time.",
+    "steps": [
+      {
+        "title": "Start the game",
+        "body": "Open the play page and allow the embedded game to finish loading before interacting."
+      },
+      {
+        "title": "Check the objective",
+        "body": "Look for the game goal, control hints, and any first-level instructions."
+      },
+      {
+        "title": "Make a careful first attempt",
+        "body": "Play one round at a steady pace so you understand how the game reacts."
+      },
+      {
+        "title": "Use what you learn",
+        "body": "Adjust your timing, aim, path, or upgrades based on what caused trouble before."
+      }
+    ],
+    "mechanic": "Defeat incoming enemies, collect rewards, upgrade defensive power, and choose bonuses that fit your current run. Survival depends on balancing immediate safety with long-term strength.",
+    "difficultyProgression": "The early waves teach the upgrade rhythm. Later waves pressure weak spots, so choosing the right card or improvement at the right time becomes important.",
+    "tips": [
+      "Upgrade core defenses before spreading resources too thin.",
+      "Choose bonuses that solve your current weakness.",
+      "Watch enemy paths so you know where pressure is building.",
+      "Do not wait too long to spend rewards during a difficult run."
+    ]
+  },
+  "blog": {
+    "headline": "Gear Defenders Guides",
+    "subheading": "Practical notes for better browser sessions.",
+    "introParagraph": "Read simple tips about controls, pacing, and strategy before you play Gear Defenders.",
+    "posts": [
+      {
+        "slug": "getting-started",
+        "title": "Getting Started With Gear Defenders",
+        "excerpt": "A quick overview for your first session.",
+        "date": "2026-05-13",
+        "readTime": "3 min",
+        "category": "Guide"
+      },
+      {
+        "slug": "better-runs",
+        "title": "How to Improve Your Next Run",
+        "excerpt": "Small habits that help you play with more control.",
+        "date": "2026-05-13",
+        "readTime": "4 min",
+        "category": "Tips"
+      },
+      {
+        "slug": "browser-play",
+        "title": "Why Browser Games Are Good for Short Breaks",
+        "excerpt": "How instant play makes casual sessions easier.",
+        "date": "2026-05-13",
+        "readTime": "3 min",
+        "category": "Browser Games"
+      }
+    ]
+  }
+}
