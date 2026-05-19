@@ -222,28 +222,43 @@
     "steps": [
       {
         "title": "Start the game",
-        "body": "Open the play page and allow the embedded game to finish loading before interacting."
+        "desc": "Open the play page and allow the embedded game to finish loading before interacting."
       },
       {
         "title": "Check the objective",
-        "body": "Look for the game goal, control hints, and any first-level instructions."
+        "desc": "Look for the game goal, control hints, and any first-level instructions."
       },
       {
         "title": "Make a careful first attempt",
-        "body": "Play one round at a steady pace so you understand how the game reacts."
+        "desc": "Play one round at a steady pace so you understand how the game reacts."
       },
       {
         "title": "Use what you learn",
-        "body": "Adjust your timing, aim, path, or upgrades based on what caused trouble before."
+        "desc": "Adjust your timing, aim, path, or upgrades based on what caused trouble before."
       }
     ],
-    "mechanic": "Defeat incoming enemies, collect rewards, upgrade defensive power, and choose bonuses that fit your current run. Survival depends on balancing immediate safety with long-term strength.",
+    "mechanic": {
+      "title": "Core Mechanic",
+      "desc": "Defeat incoming enemies, collect rewards, upgrade defensive power, and choose bonuses that fit your current run. Survival depends on balancing immediate safety with long-term strength."
+    },
     "difficultyProgression": "The early waves teach the upgrade rhythm. Later waves pressure weak spots, so choosing the right card or improvement at the right time becomes important.",
     "tips": [
-      "Upgrade core defenses before spreading resources too thin.",
-      "Choose bonuses that solve your current weakness.",
-      "Watch enemy paths so you know where pressure is building.",
-      "Do not wait too long to spend rewards during a difficult run."
+      {
+        "title": "Build the core first",
+        "desc": "Upgrade core defenses before spreading resources too thin."
+      },
+      {
+        "title": "Choose useful bonuses",
+        "desc": "Choose bonuses that solve your current weakness."
+      },
+      {
+        "title": "Watch the pressure",
+        "desc": "Watch enemy paths so you know where pressure is building."
+      },
+      {
+        "title": "Spend when needed",
+        "desc": "Do not wait too long to spend rewards during a difficult run."
+      }
     ]
   },
   "blog": {
@@ -257,7 +272,24 @@
         "excerpt": "A quick overview for your first session.",
         "date": "2026-05-13",
         "readTime": "3 min",
-        "category": "Guide"
+        "category": "Guide",
+        "icon": "guide",
+        "sections": [
+          {
+            "heading": "Start With the First Wave",
+            "paragraphs": [
+              "Gear Defenders is easiest to learn when you use the first wave to understand enemy movement and reward timing.",
+              "Watch where pressure builds, then choose upgrades that make the next wave easier to control."
+            ]
+          },
+          {
+            "heading": "Understand the Defense Loop",
+            "paragraphs": [
+              "Each run asks you to survive the current threat while preparing for the next one.",
+              "Good choices balance immediate safety with upgrades that keep scaling later."
+            ]
+          }
+        ]
       },
       {
         "slug": "better-runs",
@@ -265,7 +297,24 @@
         "excerpt": "Small habits that help you play with more control.",
         "date": "2026-05-13",
         "readTime": "4 min",
-        "category": "Tips"
+        "category": "Tips",
+        "icon": "tips",
+        "sections": [
+          {
+            "heading": "Fix the Weakest Point",
+            "paragraphs": [
+              "A better run usually starts by identifying where the last one broke down.",
+              "Choose upgrades that address that weakness before adding extra power somewhere else."
+            ]
+          },
+          {
+            "heading": "Do Not Delay Every Upgrade",
+            "paragraphs": [
+              "Saving rewards can be useful, but waiting too long may let enemies overwhelm your defense.",
+              "Spend when an upgrade clearly helps you survive the next wave."
+            ]
+          }
+        ]
       },
       {
         "slug": "browser-play",
@@ -273,7 +322,24 @@
         "excerpt": "How instant play makes casual sessions easier.",
         "date": "2026-05-13",
         "readTime": "3 min",
-        "category": "Browser Games"
+        "category": "Browser Games",
+        "icon": "browser",
+        "sections": [
+          {
+            "heading": "Quick Access",
+            "paragraphs": [
+              "Browser play keeps Gear Defenders easy to open because there is no install step or account setup on this site.",
+              "That makes it practical for a short run when you want a focused break."
+            ]
+          },
+          {
+            "heading": "Short Runs Still Teach",
+            "paragraphs": [
+              "A short session can still reveal which upgrade choices work and which weaknesses need attention.",
+              "Use each run to test one habit instead of trying to change everything at once."
+            ]
+          }
+        ]
       }
     ]
   }
